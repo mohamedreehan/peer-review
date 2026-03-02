@@ -1,0 +1,95 @@
+[2026-01-05T06:00:44.635Z] info: kubernetes.yaml was copied to the config folder
+[2026-01-05T06:00:46.892Z] info: widgets.yaml was copied to the config folder
+[2026-01-05T06:00:47.026Z] info: docker.yaml was copied to the config folder
+[2026-01-05T06:00:47.060Z] info: bookmarks.yaml was copied to the config folder
+[2026-01-05T06:00:47.088Z] info: proxmox.yaml was copied to the config folder
+[2026-01-05T06:00:47.237Z] info: custom.css was copied to the config folder
+[2026-01-05T06:00:47.255Z] info: custom.js was copied to the config folder
+[2026-01-05T06:03:57.434Z] info: services.yaml was copied to the config folder
+[2026-01-05T06:05:38.142Z] info: widgets.yaml was copied to the config folder
+[2026-01-05T06:05:38.259Z] info: settings.yaml was copied to the config folder
+[2026-01-05T06:24:54.030Z] info: docker.yaml was copied to the config folder
+[2026-01-05T06:24:54.076Z] info: bookmarks.yaml was copied to the config folder
+[2026-01-05T06:29:37.090Z] info: widgets.yaml was copied to the config folder
+[2026-01-05T06:29:37.155Z] info: settings.yaml was copied to the config folder
+[2026-01-05T06:29:37.180Z] info: bookmarks.yaml was copied to the config folder
+[2026-01-05T06:29:37.196Z] info: kubernetes.yaml was copied to the config folder
+[2026-01-05T06:29:37.211Z] info: proxmox.yaml was copied to the config folder
+[2026-01-05T06:30:46.858Z] info: widgets.yaml was copied to the config folder
+[2026-01-05T06:30:46.960Z] info: settings.yaml was copied to the config folder
+[2026-01-05T06:30:46.989Z] info: bookmarks.yaml was copied to the config folder
+[2026-01-05T06:30:47.005Z] info: kubernetes.yaml was copied to the config folder
+[2026-01-05T06:30:47.024Z] info: proxmox.yaml was copied to the config folder
+[2026-01-05T06:44:52.188Z] error: Failed to load services.yaml, please check for errors
+[2026-01-05T06:44:52.197Z] error: YAMLException: bad indentation of a mapping entry (44:14)
+
+ 41 | 
+ 42 |     - HackerRank:
+ 43 |         href: https://www.hackerrank.com/
+ 44 |          icon: mdi-code-tags
+-------------------^
+ 45 | 
+ 46 |     - CodeTantra:
+[2026-01-05T06:44:52.223Z] error: Failed to load services.yaml, please check for errors
+[2026-01-05T06:44:52.224Z] error: YAMLException: bad indentation of a mapping entry (44:14)
+
+ 41 | 
+ 42 |     - HackerRank:
+ 43 |         href: https://www.hackerrank.com/
+ 44 |          icon: mdi-code-tags
+-------------------^
+ 45 | 
+ 46 |     - CodeTantra:
+[2026-01-05T06:44:53.186Z] error: Failed to load services.yaml, please check for errors
+[2026-01-05T06:44:53.187Z] error: YAMLException: bad indentation of a mapping entry (44:14)
+
+ 41 | 
+ 42 |     - HackerRank:
+ 43 |         href: https://www.hackerrank.com/
+ 44 |          icon: mdi-code-tags
+-------------------^
+ 45 | 
+ 46 |     - CodeTantra:
+[2026-01-05T06:45:00.252Z] error: Failed to load services.yaml, please check for errors
+[2026-01-05T06:45:00.253Z] error: YAMLException: bad indentation of a mapping entry (44:14)
+
+ 41 | 
+ 42 |     - HackerRank:
+ 43 |         href: https://www.hackerrank.com/
+ 44 |          icon: mdi-code-tags
+-------------------^
+ 45 | 
+ 46 |     - CodeTantra:
+[2026-01-05T08:41:11.966Z] warn: <service-helpers> Error parsing service "Shopping" from config. Ensure required fields are present.
+[2026-01-05T08:41:11.983Z] warn: <service-helpers> Error parsing service "Shopping" from config. Ensure required fields are present.
+[2026-01-05T08:41:13.408Z] warn: <service-helpers> Error parsing service "Shopping" from config. Ensure required fields are present.
+[2026-01-05T08:41:53.425Z] error: Failed to load services.yaml, please check for errors
+[2026-01-05T08:41:53.426Z] error: YAMLException: bad indentation of a sequence entry (59:3)
+
+ 56 |         href: https://code.visual ...
+ 57 |         icon: mdi-microsoft-visua ...
+ 58 | 
+ 59 |   - Shopping:
+--------^
+ 60 |     - Amazon:
+ 61 |         href: https://www.amazon.in/
+[2026-01-05T08:41:53.473Z] error: Failed to load services.yaml, please check for errors
+[2026-01-05T08:41:53.473Z] error: YAMLException: bad indentation of a sequence entry (59:3)
+
+ 56 |         href: https://code.visual ...
+ 57 |         icon: mdi-microsoft-visua ...
+ 58 | 
+ 59 |   - Shopping:
+--------^
+ 60 |     - Amazon:
+ 61 |         href: https://www.amazon.in/
+[2026-01-05T08:41:54.147Z] error: Failed to load services.yaml, please check for errors
+[2026-01-05T08:41:54.148Z] error: YAMLException: bad indentation of a sequence entry (59:3)
+
+ 56 |         href: https://code.visual ...
+ 57 |         icon: mdi-microsoft-visua ...
+ 58 | 
+ 59 |   - Shopping:
+--------^
+ 60 |     - Amazon:
+ 61 |         href: https://www.amazon.in/

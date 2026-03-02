@@ -1,0 +1,272 @@
+- University:
+    - ERP:
+        href: https://newerp.kluniversity.in
+        icon: mdi-school
+    - LMS:
+        href: https://lms.kluniversity.in/login/index.php
+        icon: mdi-book-open-page-variant
+    - SAC Portal:
+        href: https://sac.kluniversity.in/
+        icon: mdi-account-group
+    - KLEF Academics:
+        href: https://academics.klef.in/login
+        icon: mdi-school-outline
+
+- Social:
+    - Instagram:
+        href: https://www.instagram.com/
+        icon: mdi-instagram
+    - Facebook:
+        href: https://www.facebook.com/
+        icon: mdi-facebook
+    - X (Twitter):
+        href: https://x.com/
+        icon: mdi-twitter
+    - WhatsApp Web:
+        href: https://web.whatsapp.com/
+        icon: mdi-whatsapp
+    - Telegram:
+        href: https://web.telegram.org/
+        icon: mdi-telegram
+    - Snapchat:
+        href: https://www.snapchat.com/
+        icon: mdi-snapchat
+    - LinkedIn:
+        href: https://www.linkedin.com/
+        icon: mdi-linkedin
+    - Reddit:
+        href: https://www.reddit.com/
+        icon: mdi-reddit
+    - Discord:
+        href: https://discord.com/
+        icon: mdi-discord
+    - Pinterest:
+        href: https://www.pinterest.com/
+        icon: mdi-pinterest
+    - Threads:
+        href: https://www.threads.net/
+        icon: mdi-at
+    - Quora:
+        href: https://www.quora.com/
+        icon: mdi-comment-question
+
+- Entertainment:
+    - Netflix:
+        href: https://www.netflix.com
+        icon: mdi-netflix
+    - Amazon Prime Video:
+        href: https://www.primevideo.com
+        icon: mdi-amazon
+    - Disney+ Hotstar:
+        href: https://www.hotstar.com
+        icon: mdi-movie-open
+    - Zee5:
+        href: https://www.zee5.com
+        icon: mdi-television-play
+    - Sun NXT:
+        href: https://www.sunnxt.com
+        icon: mdi-video-vintage
+    - ETV Win:
+        href: https://www.etvwin.com
+        icon: mdi-play-box
+
+- Anime:
+    - Crunchyroll:
+        href: https://www.crunchyroll.com
+        icon: mdi-drama-masks
+    - Netflix Anime:
+        href: https://www.netflix.com/browse/genre/7424
+        icon: mdi-netflix
+    - AniWatch:
+        href: https://aniwatch.to
+        icon: mdi-animation-play
+    - 9Anime:
+        href: https://9anime.pl
+        icon: mdi-play-circle
+    - Gogoanime:
+        href: https://gogoanime.dk
+        icon: mdi-video
+
+- Gaming:
+    - Steam:
+        href: https://store.steampowered.com/
+        icon: mdi-steam
+    - Epic Games:
+        href: https://store.epicgames.com/
+        icon: mdi-controller-classic
+    - PlayStation:
+        href: https://www.playstation.com/
+        icon: mdi-playstation
+    - Xbox:
+        href: https://www.xbox.com/
+        icon: mdi-xbox
+    - Nintendo:
+        href: https://www.nintendo.com/
+        icon: mdi-nintendo-switch
+    - EA Games:
+        href: https://www.ea.com/
+        icon: mdi-gamepad-variant
+    - Ubisoft:
+        href: https://www.ubisoft.com/
+        icon: mdi-gamepad
+    - Battle.net:
+        href: https://www.battle.net/
+        icon: mdi-sword
+
+- Cloud:
+    - AWS:
+        href: https://aws.amazon.com/free/
+        icon: mdi-aws
+    - Oracle Login:
+        href: https://login.oracle.com/
+        icon: mdi-database
+
+- Coding Platforms:
+    - CodeChef:
+        href: https://www.codechef.com/
+        icon: mdi-chef-hat
+    - LeetCode:
+        href: https://leetcode.com/
+        icon: mdi-code-braces
+    - HackerRank:
+        href: https://www.hackerrank.com/
+        icon: mdi-hackerrank
+    - CodeTantra:
+        href: https://kluniversity.codetantra.com/login.jsp
+        icon: mdi-code-tags
+
+- Communication & Mail:
+    - Gmail:
+        href: https://mail.google.com/
+        icon: mdi-gmail
+    - Outlook:
+        href: https://outlook.live.com/
+        icon: mdi-email-outline
+    - Proton Mail:
+        href: https://mail.proton.me/
+        icon: mdi-lock
+    - Yahoo Mail:
+        href: https://mail.yahoo.com/
+        icon: mdi-email
+
+- Learning & Study:
+    - GeeksforGeeks:
+        href: https://www.geeksforgeeks.org/
+        icon: mdi-book-open-page-variant
+    - W3Schools:
+        href: https://www.w3schools.com/
+        icon: mdi-school-outline
+    - Coursera:
+        href: https://www.coursera.org/
+        icon: mdi-laptop-education
+    - Udemy:
+        href: https://www.udemy.com/
+        icon: mdi-play-circle-outline
+    - NPTEL:
+        href: https://nptel.ac.in/
+        icon: mdi-book
+
+- AI & Productivity:
+    - ChatGPT:
+        href: https://chat.openai.com/
+        icon: mdi-robot
+    - Google Gemini:
+        href: https://gemini.google.com/
+        icon: mdi-google
+    - Microsoft Copilot:
+        href: https://copilot.microsoft.com/
+        icon: mdi-microsoft
+    - Notion:
+        href: https://www.notion.so/
+        icon: mdi-note-multiple
+    - Trello:
+        href: https://trello.com/
+        icon: mdi-trello
+
+- News & Tech:
+    - Google News:
+        href: https://news.google.com/
+        icon: mdi-newspaper
+    - Hacker News:
+        href: https://news.ycombinator.com/
+        icon: mdi-fire
+    - TechCrunch:
+        href: https://techcrunch.com/
+        icon: mdi-laptop
+    - Medium:
+        href: https://medium.com/
+        icon: mdi-text
+    - Dev.to:
+        href: https://dev.to/
+        icon: mdi-code-tags
+
+- Cloud Storage:
+    - Google Drive:
+        href: https://drive.google.com/
+        icon: mdi-google-drive
+    - OneDrive:
+        href: https://onedrive.live.com/
+        icon: mdi-microsoft-onedrive
+    - Dropbox:
+        href: https://www.dropbox.com/
+        icon: mdi-dropbox
+    - MEGA:
+        href: https://mega.nz/
+        icon: mdi-cloud-lock
+
+- Music & Podcasts:
+    - Spotify:
+        href: https://open.spotify.com/
+        icon: mdi-spotify
+    - Apple Music:
+        href: https://music.apple.com/
+        icon: mdi-apple
+    - SoundCloud:
+        href: https://soundcloud.com/
+        icon: mdi-soundcloud
+    - JioSaavn:
+        href: https://www.jiosaavn.com/
+        icon: mdi-music
+
+- Career & Jobs:
+    - LinkedIn Jobs:
+        href: https://www.linkedin.com/jobs/
+        icon: mdi-briefcase
+    - Naukri:
+        href: https://www.naukri.com/
+        icon: mdi-account-tie
+    - Indeed:
+        href: https://www.indeed.com/
+        icon: mdi-magnify
+    - Internshala:
+        href: https://internshala.com/
+        icon: mdi-school
+
+- Shopping:
+    - Amazon:
+        href: https://www.amazon.in/
+        icon: mdi-amazon
+    - Flipkart:
+        href: https://www.flipkart.com/
+        icon: mdi-shopping
+    - Nykaa:
+        href: https://www.nykaa.com/
+        icon: mdi-shopping-outline
+    - Myntra:
+        href: https://www.myntra.com/
+        icon: mdi-tshirt-crew
+    - Ajio:
+        href: https://www.ajio.com/
+        icon: mdi-shopping-outline
+    - Meesho:
+        href: https://www.meesho.com/
+        icon: mdi-storefront
+    - Savana:
+        href: https://www.savana.com/
+        icon: mdi-hanger
+    - Blinkit:
+        href: https://blinkit.com/
+        icon: mdi-store
+    - BigBasket:
+        href: https://www.bigbasket.com/
+        icon: mdi-cart
